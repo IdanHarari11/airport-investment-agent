@@ -22,6 +22,8 @@ import openpyxl
 import requests
 from bs4 import BeautifulSoup
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 NORM = ROOT / "data" / "normalized"
